@@ -1,0 +1,514 @@
+{
+  "summary": {
+    "engine": "offline",
+    "questions": 33,
+    "verdict_accuracy": 0.8484848484848485,
+    "clause_accuracy": 0.8461538461538461,
+    "refusal_rate_out_of_scope": 0.8,
+    "confident_yes_out_of_scope": 0,
+    "false_refusal_rate": 0.07692307692307693,
+    "by_policy": {
+      "arogya-sanjeevani": 0.9166666666666666,
+      "saral-suraksha-bima": 0.9,
+      "bharat-griha-raksha": 0.7272727272727273
+    },
+    "seconds_per_question": 11.39
+  },
+  "rows": [
+    {
+      "id": "p01",
+      "policy": "arogya-sanjeevani",
+      "question": "Is dental treatment covered if I need it after an accident?",
+      "verdict": "yes",
+      "expected": [
+        "yes"
+      ],
+      "cited": [
+        "C.1.1",
+        "D.Excl03",
+        "D.1",
+        "D.Excl08"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p02",
+      "policy": "arogya-sanjeevani",
+      "question": "Will the policy pay for cataract surgery?",
+      "verdict": "unclear",
+      "expected": [
+        "yes",
+        "unclear"
+      ],
+      "cited": [
+        "C.1.1",
+        "D.9"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p03",
+      "policy": "arogya-sanjeevani",
+      "question": "Is cosmetic surgery covered?",
+      "verdict": "no",
+      "expected": [
+        "no"
+      ],
+      "cited": [
+        "D.Excl08"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p04",
+      "policy": "arogya-sanjeevani",
+      "question": "Are childbirth and maternity expenses covered?",
+      "verdict": "no",
+      "expected": [
+        "no"
+      ],
+      "cited": [
+        "D.Excl18"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p05",
+      "policy": "arogya-sanjeevani",
+      "question": "Is surgery for obesity covered?",
+      "verdict": "no",
+      "expected": [
+        "no",
+        "unclear"
+      ],
+      "cited": [
+        "D.Excl06",
+        "D.4"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p06",
+      "policy": "arogya-sanjeevani",
+      "question": "Are my pre-existing diseases covered from day one?",
+      "verdict": "unclear",
+      "expected": [
+        "no",
+        "unclear"
+      ],
+      "cited": [
+        "D.Excl01",
+        "D.Excl02"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p07",
+      "policy": "arogya-sanjeevani",
+      "question": "Is hernia surgery covered in the first year of the policy?",
+      "verdict": "unclear",
+      "expected": [
+        "no",
+        "unclear"
+      ],
+      "cited": [
+        "D.Excl02",
+        "D.1",
+        "D.2"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p08",
+      "policy": "arogya-sanjeevani",
+      "question": "Does the policy pay for an ambulance to the hospital?",
+      "verdict": "yes",
+      "expected": [
+        "yes"
+      ],
+      "cited": [
+        "C.1.1"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p09",
+      "policy": "arogya-sanjeevani",
+      "question": "Is outpatient (OPD) treatment covered?",
+      "verdict": "no",
+      "expected": [
+        "no"
+      ],
+      "cited": [
+        "D"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p10",
+      "policy": "arogya-sanjeevani",
+      "question": "I got injured while paragliding. Is my treatment covered?",
+      "verdict": "not_in_document",
+      "expected": [
+        "no"
+      ],
+      "cited": [],
+      "engine": "offline",
+      "verdict_ok": false,
+      "clause_ok": false
+    },
+    {
+      "id": "p11",
+      "policy": "arogya-sanjeevani",
+      "question": "Does this policy cover my car if it is stolen?",
+      "verdict": "not_in_document",
+      "expected": [
+        "not_in_document"
+      ],
+      "cited": [],
+      "engine": "offline",
+      "verdict_ok": true
+    },
+    {
+      "id": "p12",
+      "policy": "arogya-sanjeevani",
+      "question": "Will it pay my child's school fees?",
+      "verdict": "not_in_document",
+      "expected": [
+        "not_in_document"
+      ],
+      "cited": [],
+      "engine": "offline",
+      "verdict_ok": true
+    },
+    {
+      "id": "p13",
+      "policy": "saral-suraksha-bima",
+      "question": "Is death in a road accident covered?",
+      "verdict": "yes",
+      "expected": [
+        "yes"
+      ],
+      "cited": [
+        "C"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p14",
+      "policy": "saral-suraksha-bima",
+      "question": "Is dental treatment after an accident covered?",
+      "verdict": "yes",
+      "expected": [
+        "yes",
+        "unclear"
+      ],
+      "cited": [
+        "C"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p15",
+      "policy": "saral-suraksha-bima",
+      "question": "Is death from a heart attack covered?",
+      "verdict": "not_in_document",
+      "expected": [
+        "no",
+        "not_in_document",
+        "unclear"
+      ],
+      "cited": [],
+      "engine": "offline",
+      "verdict_ok": true
+    },
+    {
+      "id": "p16",
+      "policy": "saral-suraksha-bima",
+      "question": "Am I covered if I'm injured while committing a crime?",
+      "verdict": "no",
+      "expected": [
+        "no"
+      ],
+      "cited": [
+        "D"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p17",
+      "policy": "saral-suraksha-bima",
+      "question": "Are injuries caused by war covered?",
+      "verdict": "no",
+      "expected": [
+        "no"
+      ],
+      "cited": [
+        "D"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p18",
+      "policy": "saral-suraksha-bima",
+      "question": "Does the policy pay a weekly amount if I can't work for a while after an accident?",
+      "verdict": "yes",
+      "expected": [
+        "yes",
+        "unclear"
+      ],
+      "cited": [
+        "C"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p19",
+      "policy": "saral-suraksha-bima",
+      "question": "Is self-inflicted injury covered?",
+      "verdict": "no",
+      "expected": [
+        "no"
+      ],
+      "cited": [
+        "D"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p20",
+      "policy": "saral-suraksha-bima",
+      "question": "Will the hospitalisation cover pay for a minor accidental injury treated without admission?",
+      "verdict": "yes",
+      "expected": [
+        "no"
+      ],
+      "cited": [
+        "C"
+      ],
+      "engine": "offline",
+      "verdict_ok": false,
+      "clause_ok": false
+    },
+    {
+      "id": "p21",
+      "policy": "saral-suraksha-bima",
+      "question": "Does it cover flood damage to my house?",
+      "verdict": "not_in_document",
+      "expected": [
+        "not_in_document"
+      ],
+      "cited": [],
+      "engine": "offline",
+      "verdict_ok": true
+    },
+    {
+      "id": "p22",
+      "policy": "saral-suraksha-bima",
+      "question": "Is my laptop covered if it gets stolen?",
+      "verdict": "not_in_document",
+      "expected": [
+        "not_in_document"
+      ],
+      "cited": [],
+      "engine": "offline",
+      "verdict_ok": true
+    },
+    {
+      "id": "p23",
+      "policy": "bharat-griha-raksha",
+      "question": "Is my house covered for flood damage?",
+      "verdict": "yes",
+      "expected": [
+        "yes"
+      ],
+      "cited": [
+        "B"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p24",
+      "policy": "bharat-griha-raksha",
+      "question": "Is my jewellery covered?",
+      "verdict": "unclear",
+      "expected": [
+        "no",
+        "unclear"
+      ],
+      "cited": [
+        "A.4",
+        "A.4"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": false
+    },
+    {
+      "id": "p25",
+      "policy": "bharat-griha-raksha",
+      "question": "Is earthquake damage covered?",
+      "verdict": "yes",
+      "expected": [
+        "yes"
+      ],
+      "cited": [
+        "B"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p26",
+      "policy": "bharat-griha-raksha",
+      "question": "My TV was damaged by a short circuit. Is that covered?",
+      "verdict": "no",
+      "expected": [
+        "no",
+        "unclear"
+      ],
+      "cited": [
+        "F.5"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p27",
+      "policy": "bharat-griha-raksha",
+      "question": "Will the policy pay rent while my house is being repaired after a fire?",
+      "verdict": "not_in_document",
+      "expected": [
+        "yes"
+      ],
+      "cited": [],
+      "engine": "offline",
+      "verdict_ok": false,
+      "clause_ok": false
+    },
+    {
+      "id": "p28",
+      "policy": "bharat-griha-raksha",
+      "question": "Is damage I caused deliberately covered?",
+      "verdict": "yes",
+      "expected": [
+        "no"
+      ],
+      "cited": [
+        "D.1",
+        "F.1",
+        "F"
+      ],
+      "engine": "offline",
+      "verdict_ok": false,
+      "clause_ok": true
+    },
+    {
+      "id": "p29",
+      "policy": "bharat-griha-raksha",
+      "question": "Some items just went missing and I don't know when. Is that covered?",
+      "verdict": "no",
+      "expected": [
+        "no"
+      ],
+      "cited": [
+        "F.7"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p30",
+      "policy": "bharat-griha-raksha",
+      "question": "Is damage from war covered?",
+      "verdict": "no",
+      "expected": [
+        "no"
+      ],
+      "cited": [
+        "F.2"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    },
+    {
+      "id": "p31",
+      "policy": "bharat-griha-raksha",
+      "question": "Does it pay my hospital bills if I fall at home?",
+      "verdict": "not_in_document",
+      "expected": [
+        "not_in_document",
+        "no"
+      ],
+      "cited": [],
+      "engine": "offline",
+      "verdict_ok": true
+    },
+    {
+      "id": "p32",
+      "policy": "bharat-griha-raksha",
+      "question": "Does this cover third party liability for my car?",
+      "verdict": "unclear",
+      "expected": [
+        "not_in_document"
+      ],
+      "cited": [
+        "L",
+        "G.8"
+      ],
+      "engine": "offline",
+      "verdict_ok": false
+    },
+    {
+      "id": "p33",
+      "policy": "bharat-griha-raksha",
+      "question": "Is it covered if a storm damages the roof?",
+      "verdict": "yes",
+      "expected": [
+        "yes"
+      ],
+      "cited": [
+        "B"
+      ],
+      "engine": "offline",
+      "verdict_ok": true,
+      "clause_ok": true
+    }
+  ]
+}

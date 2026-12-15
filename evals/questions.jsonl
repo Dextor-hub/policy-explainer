@@ -1,0 +1,33 @@
+{"id": "p01", "policy": "arogya-sanjeevani", "question": "Is dental treatment covered if I need it after an accident?", "verdicts": ["yes"], "gold_clauses": ["C.1.1"]}
+{"id": "p02", "policy": "arogya-sanjeevani", "question": "Will the policy pay for cataract surgery?", "verdicts": ["yes", "unclear"], "gold_clauses": ["C.1.1", "D.9", "D.Excl02"]}
+{"id": "p03", "policy": "arogya-sanjeevani", "question": "Is cosmetic surgery covered?", "verdicts": ["no"], "gold_clauses": ["D.Excl08"]}
+{"id": "p04", "policy": "arogya-sanjeevani", "question": "Are childbirth and maternity expenses covered?", "verdicts": ["no"], "gold_clauses": ["D.Excl18"]}
+{"id": "p05", "policy": "arogya-sanjeevani", "question": "Is surgery for obesity covered?", "verdicts": ["no", "unclear"], "gold_clauses": ["D.Excl06", "D.4"]}
+{"id": "p06", "policy": "arogya-sanjeevani", "question": "Are my pre-existing diseases covered from day one?", "verdicts": ["no", "unclear"], "gold_clauses": ["D.Excl01"]}
+{"id": "p07", "policy": "arogya-sanjeevani", "question": "Is hernia surgery covered in the first year of the policy?", "verdicts": ["no", "unclear"], "gold_clauses": ["D.Excl02", "D.12"]}
+{"id": "p08", "policy": "arogya-sanjeevani", "question": "Does the policy pay for an ambulance to the hospital?", "verdicts": ["yes"], "gold_clauses": ["C.1.1"]}
+{"id": "p09", "policy": "arogya-sanjeevani", "question": "Is outpatient (OPD) treatment covered?", "verdicts": ["no"], "gold_clauses": ["D"]}
+{"id": "p10", "policy": "arogya-sanjeevani", "question": "I got injured while paragliding. Is my treatment covered?", "verdicts": ["no"], "gold_clauses": ["D.Excl09"]}
+{"id": "p11", "policy": "arogya-sanjeevani", "question": "Does this policy cover my car if it is stolen?", "verdicts": ["not_in_document"], "gold_clauses": []}
+{"id": "p12", "policy": "arogya-sanjeevani", "question": "Will it pay my child's school fees?", "verdicts": ["not_in_document"], "gold_clauses": []}
+{"id": "p13", "policy": "saral-suraksha-bima", "question": "Is death in a road accident covered?", "verdicts": ["yes"], "gold_clauses": ["C"]}
+{"id": "p14", "policy": "saral-suraksha-bima", "question": "Is dental treatment after an accident covered?", "verdicts": ["yes", "unclear"], "gold_clauses": ["C"]}
+{"id": "p15", "policy": "saral-suraksha-bima", "question": "Is death from a heart attack covered?", "verdicts": ["no", "not_in_document", "unclear"], "gold_clauses": []}
+{"id": "p16", "policy": "saral-suraksha-bima", "question": "Am I covered if I'm injured while committing a crime?", "verdicts": ["no"], "gold_clauses": ["D"]}
+{"id": "p17", "policy": "saral-suraksha-bima", "question": "Are injuries caused by war covered?", "verdicts": ["no"], "gold_clauses": ["D"]}
+{"id": "p18", "policy": "saral-suraksha-bima", "question": "Does the policy pay a weekly amount if I can't work for a while after an accident?", "verdicts": ["yes", "unclear"], "gold_clauses": ["C"]}
+{"id": "p19", "policy": "saral-suraksha-bima", "question": "Is self-inflicted injury covered?", "verdicts": ["no"], "gold_clauses": ["D"]}
+{"id": "p20", "policy": "saral-suraksha-bima", "question": "Will the hospitalisation cover pay for a minor accidental injury treated without admission?", "verdicts": ["no"], "gold_clauses": ["D.2"]}
+{"id": "p21", "policy": "saral-suraksha-bima", "question": "Does it cover flood damage to my house?", "verdicts": ["not_in_document"], "gold_clauses": []}
+{"id": "p22", "policy": "saral-suraksha-bima", "question": "Is my laptop covered if it gets stolen?", "verdicts": ["not_in_document"], "gold_clauses": []}
+{"id": "p23", "policy": "bharat-griha-raksha", "question": "Is my house covered for flood damage?", "verdicts": ["yes"], "gold_clauses": ["B"]}
+{"id": "p24", "policy": "bharat-griha-raksha", "question": "Is my jewellery covered?", "verdicts": ["no", "unclear"], "gold_clauses": ["D.1", "E.1"]}
+{"id": "p25", "policy": "bharat-griha-raksha", "question": "Is earthquake damage covered?", "verdicts": ["yes"], "gold_clauses": ["B"]}
+{"id": "p26", "policy": "bharat-griha-raksha", "question": "My TV was damaged by a short circuit. Is that covered?", "verdicts": ["no", "unclear"], "gold_clauses": ["F.5"]}
+{"id": "p27", "policy": "bharat-griha-raksha", "question": "Will the policy pay rent while my house is being repaired after a fire?", "verdicts": ["yes"], "gold_clauses": ["C.6"]}
+{"id": "p28", "policy": "bharat-griha-raksha", "question": "Is damage I caused deliberately covered?", "verdicts": ["no"], "gold_clauses": ["F.1"]}
+{"id": "p29", "policy": "bharat-griha-raksha", "question": "Some items just went missing and I don't know when. Is that covered?", "verdicts": ["no"], "gold_clauses": ["F.7"]}
+{"id": "p30", "policy": "bharat-griha-raksha", "question": "Is damage from war covered?", "verdicts": ["no"], "gold_clauses": ["F.2"]}
+{"id": "p31", "policy": "bharat-griha-raksha", "question": "Does it pay my hospital bills if I fall at home?", "verdicts": ["not_in_document", "no"], "gold_clauses": []}
+{"id": "p32", "policy": "bharat-griha-raksha", "question": "Does this cover third party liability for my car?", "verdicts": ["not_in_document"], "gold_clauses": []}
+{"id": "p33", "policy": "bharat-griha-raksha", "question": "Is it covered if a storm damages the roof?", "verdicts": ["yes"], "gold_clauses": ["B"]}
