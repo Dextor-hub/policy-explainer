@@ -128,7 +128,3 @@ tests/          parser, exception handling, refusals, Hindi templates
 - It answers from the policy wording only. It doesn't know your sum insured, your plan variant or your policy schedule, and a real claim depends on all of those.
 - The parser is built for IRDAI-style wordings. A policy with a very different layout would need its section patterns adjusted.
 - This is a portfolio project, not advice. Ask the insurer before you rely on a verdict.
-
-## Resume line
-
-Built a policy Q&A tool over three public Indian insurance wordings that returns a structured yes/no/unclear verdict with the exact clause, checking every exclusion item and refusing out-of-scope questions; 85% verdict accuracy and zero false "covered" answers on a 33-question eval, with Hindi summaries and a Claude path behind the same schema.
